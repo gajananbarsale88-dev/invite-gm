@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <!-- WhatsApp / Social Sharing -->
+  <meta property="og:title" content="Save the Date | Gajanan ❤️ Manisha">
+  <meta property="og:description" content="With the blessings of family, two hearts unite forever. Save the Date 💍">
+  <meta property="og:type" content="website">
+  <!-- You can add og:image later if hosting -->
+
+  <title>Save the Date | Gajanan ❤️ Manisha</title>
+
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --royal: #7a1f3d;
+      --gold: #c9a24d;
+      --bg: #fff8f3;
+      --text: #2b2b2b;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #fff1e6, var(--bg));
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 45px 35px;
+      border-radius: 24px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+      max-width: 420px;
+      animation: fadeIn 1.2s ease-in-out;
+      border: 2px solid var(--gold);
+      <div id="qrcode" style="margin-top:25px;"></div>
+<p style="font-size:13px;color:#777;margin-top:8px;">
+  Scan to view invitation
+</p>
+
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      font-size: 22px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--royal);
+      margin-bottom: 10px;
+    }
+
+    .divider {
+      width: 80px;
+      height: 3px;
+      background: linear-gradient(to right, var(--gold), var(--royal), var(--gold));
+      margin: 14px auto 24px;
+      border-radius: 10px;
+    }
+
+    .shlok {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      color: #5a3a2e;
+      margin-bottom: 22px;
+      line-height: 1.5;
+    }
+
+    .date {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      font-weight: 600;
+      color: var(--royal);
+      margin: 18px 0;
+    }
+
+    .date span {
+      color: var(--gold);
+      font-size: 20px;
+      display: block;
+      margin-top: 4px;
+      letter-spacing: 2px;
+    }
+
+    p {
+      font-size: 16px;
+      margin: 12px 0;
+    }
+
+    .hearts {
+      font-size: 30px;
+      margin: 10px 0;
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    .names {
+      font-size: 26px;
+      font-weight: 600;
+      margin-top: 18px;
+      color: var(--royal);
+    }
+
+    .footer {
+      font-size: 14px;
+      margin-top: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>Save the Date</h1>
+    <div class="divider"></div>
+
+    <div class="shlok">
+      ॥ वक्रतुंड महाकाय सूर्यकोटि समप्रभ ॥<br>
+      निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+    </div>
+
+    <div class="date">
+      3rd May 2020
+      <span>Sunday</span>
+    </div>
+
+    <p>With the blessings of our families,<br>two hearts unite in sacred matrimony.</p>
+
+    <div class="hearts">💍✨💍</div>
+
+    <div class="names">Gajanan ❤️ Manisha</div>
+
+    <div class="footer">
+      Two Hearts • One Promise • Forever
+    </div>
+  </div>
+<script>
+  new QRCode(document.getElementById("qrcode"), {
+    text: "YOUR_INVITE_LINK_HERE",
+    width: 130,
+    height: 130,
+    colorDark: "#7a1f3d",
+    colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.H
+  });
+</script>
+
+</body>
+</html>
